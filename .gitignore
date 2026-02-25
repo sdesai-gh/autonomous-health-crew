@@ -1,0 +1,10 @@
+# Sensitive Credentials
+.env
+
+# Agentic Outputs
+meal_plan_*.md
+grocery_list_*.md
+
+# Python Cache
+__pycache__/
+*.pyc
